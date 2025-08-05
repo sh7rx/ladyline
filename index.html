@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<!------------------------------------------->
+<head>
+    <meta charset="UTF-8">
+    <meta http-aquiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ladyline</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.man.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="image/icons.jpg" type="image/png">
+<!------------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+<!------------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+<!------------------->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lateef:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<!------------------------------------------->
+<body>
+<!------------------------------------------->
+    <header>
+        <input type="checkbox" mane="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+        <a href="#" class="logo">Ladyline<span> BY FRIDA HUSSIN</span></a>
+        <nav class="navbar" id="navbar">
+            <a href="index.html">الصفحة الرئيسية</a>
+            <a href="paper.html">كتب ورقية</h1></a>
+            <a href="electronic.html">كتب رقمية</a>
+        </nav>
+
+    </header>
+<!------------------------------------------->
+    <section class="home" id="الصفحة الرئيسية">
+        <div class="content">
+    <span>لا نهضة بلا قراءة <br/> و القراءة بوابة الحضارة</span>
+   <p>هذه المكتبة وُلدت من شغف و كل ما فيها <br/> هوا إنعكاس لرحلتي مع القراءة</p>
+<!-------------->
+<div class="search-box">
+  <input id="searchInput" type="text" placeholder="ابحث عن كتاب ورقي أو رقمي" class="search-input">
+  <button onclick="searchProduct()" class="search-btn"><i class="fas fa-search"></i></button>
+</div>
+        </div>
+    </section>
+<!------------------------------------------->
+         <section class="about">
+        <div class="content">
+               <p>كل ما تَرونه هنا بدأ من شغف شخصي <br/> من الأسم إلى الكتب إلى تفاصيل المتجر <br/> 
+               وُلد هذا المشروع من حب حقيقي للقراءة و المعرفة <br/> كل إختيار في هذه المكتبة قائم على تجربة شخصية <br/> 
+               و قراءة فعلية <br/>
+               <br/>نؤمن أن الكتاب الجيد يُشارك <br/> و ما نود تقديمه لكم <br/> هو خلاصة ما لمسنا أثره و تعلّمناه <br/> لعل ما ألهمنا يُلهمكم أيضًا</p>
+               </div>
+        </div>
+        <div class="credit">Created by Sharifa Hussin</div>
+    </section>
+<!------------------------------------------->
+<script>
+  function searchProduct() {
+    const query = document.getElementById("searchInput").value.toLowerCase();
+    
+    if (query.includes("ورقي") || query.includes("كتاب ورقي")) {
+      window.location.href = "paper.html";
+    } else if (query.includes("رقمي") || query.includes("كتاب رقمي") || query.includes("إلكتروني")) {
+      window.location.href = "electronic.html";
+    } else {
+      alert("الرجاء كتابة نوع المنتج: ورقي أو رقمي");
+    }
+  }
+</script>
+<!------------------------------------------->
+</body>
+</html>
